@@ -12,5 +12,14 @@ int main() {
 
   printf("=== Selamat datang di Aiko Astro-Weight ===\n");
 
+  printf("Masukan berat badanmu di bumi (kg): ");
+  scanf("%f", &beratBumi);
+
+  if (beratBumi <= 0) {
+    printf("Error! berat badan harus lebih dari nol.\n");
+    return 1;
+  } else {
+    // tampilkan menu
+  }
   return 0;
 }
